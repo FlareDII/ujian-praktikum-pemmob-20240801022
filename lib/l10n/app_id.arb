@@ -1,0 +1,90 @@
+{
+  "@@locale": "id",
+  "appTitle": "Katalog Buku",
+  "bookCatalog": "Katalog Buku",
+  "addBook": "Tambah Buku",
+  "delete": "Hapus",
+  "title": "Judul",
+  "author": "Penulis",
+  "readingStatus": "Status Baca",
+  "notRead": "Belum Dibaca",
+  "read": "Sudah Dibaca",
+  "location": "Lokasi",
+  "bookInfo": "Informasi Buku",
+  "bookId": "ID Buku",
+  "darkMode": "Mode Gelap",
+  "enterBookTitle": "Masukkan judul buku",
+  "enterAuthorName": "Masukkan nama penulis",
+  "enterApp": "Masuk ke Aplikasi",
+  "bookCollection": "Koleksi Buku Saya",
+  "summarySettings": "Ringkasan & Pengaturan",
+  "bookDetail": "Detail Buku",
+  "save": "Simpan",
+  "cancel": "Batal",
+  "close": "Tutup",
+  "titleRequired": "Judul buku tidak boleh kosong",
+  "authorRequired": "Nama penulis tidak boleh kosong",
+  "loading": "Memuat...",
+  "loadingBooks": "Memuat daftar buku...",
+  "savingBook": "Menyimpan buku...",
+  "deletingBook": "Menghapus buku...",
+  "updatingStatus": "Memperbarui status...",
+  "bookAdded": "Buku berhasil ditambahkan",
+  "bookAddOffline": "Buku disimpan lokal (server tidak terjangkau)",
+  "bookAddFailed": "Gagal menambahkan buku ke server",
+  "bookDeleted": "Buku berhasil dihapus",
+  "bookDeleteOffline": "Buku dihapus lokal (server tidak terjangkau)",
+  "bookDeleteFailed": "Gagal menghapus buku dari server",
+  "statusUpdated": "Status baca berhasil diperbarui",
+  "statusUpdatedOffline": "Status diperbarui lokal (server tidak terjangkau)",
+  "statusUpdateFailed": "Gagal memperbarui status baca di server",
+  "connectionError": "Koneksi gagal. Periksa jaringan Anda.",
+  "deleteConfirm": "Hapus \"{title}\" dari koleksi?",
+  "@deleteConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "yesDelete": "Ya, Hapus",
+  "emptyCatalog": "Koleksi buku masih kosong",
+  "emptyCatalogHint": "Tambahkan buku baru melalui tombol di bawah.",
+  "retry": "Coba Lagi",
+  "refresh": "Muat Ulang",
+  "dataRefreshed": "Daftar buku berhasil dimuat ulang",
+  "storageWarning": "Penyimpanan Lokal Bermasalah",
+  "totalBooks": "Total Buku",
+  "readCount": "Sudah Dibaca",
+  "notReadCount": "Belum Dibaca",
+  "statistics": "Statistik Koleksi",
+  "settings": "Pengaturan",
+  "language": "Bahasa",
+  "indonesian": "Indonesia",
+  "english": "Inggris",
+  "studentProfile": "Profil Mahasiswa",
+  "name": "Nama",
+  "nim": "NIM",
+  "studyProgram": "Program Studi",
+  "campus": "Kampus",
+  "semester": "Semester",
+  "coordinates": "Latitude: {lat}, Longitude: {lng}",
+  "@coordinates": {
+    "placeholders": {
+      "lat": {
+        "type": "String"
+      },
+      "lng": {
+        "type": "String"
+      }
+    }
+  },
+  "markAsRead": "Tandai Sudah Dibaca",
+  "markAsNotRead": "Tandai Belum Dibaca",
+  "addAnotherBook": "Tambah Buku Lagi",
+  "welcomeTagline": "Catat koleksi buku milikmu dan pantau progres bacaanmu.",
+  "splashCaption": "Ujian Praktikum Pemrograman Mobile",
+  "studentName": "Nama Mahasiswa",
+  "knownAs": "Dikenal Sebagai",
+  "identity": "Identitas"
+}

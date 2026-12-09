@@ -1,0 +1,90 @@
+{
+  "@@locale": "en",
+  "appTitle": "Book Catalog",
+  "bookCatalog": "Book Catalog",
+  "addBook": "Add Book",
+  "delete": "Delete",
+  "title": "Title",
+  "author": "Author",
+  "readingStatus": "Reading Status",
+  "notRead": "Not Read",
+  "read": "Read",
+  "location": "Location",
+  "bookInfo": "Book Information",
+  "bookId": "Book ID",
+  "darkMode": "Dark Mode",
+  "enterBookTitle": "Enter book title",
+  "enterAuthorName": "Enter author name",
+  "enterApp": "Enter the App",
+  "bookCollection": "My Book Collection",
+  "summarySettings": "Summary & Settings",
+  "bookDetail": "Book Detail",
+  "save": "Save",
+  "cancel": "Cancel",
+  "close": "Close",
+  "titleRequired": "Book title cannot be empty",
+  "authorRequired": "Author name cannot be empty",
+  "loading": "Loading...",
+  "loadingBooks": "Loading book list...",
+  "savingBook": "Saving book...",
+  "deletingBook": "Deleting book...",
+  "updatingStatus": "Updating status...",
+  "bookAdded": "Book added successfully",
+  "bookAddOffline": "Book saved locally (server unreachable)",
+  "bookAddFailed": "Failed to add book to the server",
+  "bookDeleted": "Book deleted successfully",
+  "bookDeleteOffline": "Book deleted locally (server unreachable)",
+  "bookDeleteFailed": "Failed to delete book from the server",
+  "statusUpdated": "Reading status updated successfully",
+  "statusUpdatedOffline": "Status updated locally (server unreachable)",
+  "statusUpdateFailed": "Failed to update reading status on the server",
+  "connectionError": "Connection failed. Please check your network.",
+  "deleteConfirm": "Delete \"{title}\" from the collection?",
+  "@deleteConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "yesDelete": "Yes, Delete",
+  "emptyCatalog": "The book collection is still empty",
+  "emptyCatalogHint": "Add a new book using the button below.",
+  "retry": "Retry",
+  "refresh": "Refresh",
+  "dataRefreshed": "Book list refreshed successfully",
+  "storageWarning": "Local Storage Problem",
+  "totalBooks": "Total Books",
+  "readCount": "Read",
+  "notReadCount": "Not Read",
+  "statistics": "Collection Statistics",
+  "settings": "Settings",
+  "language": "Language",
+  "indonesian": "Indonesian",
+  "english": "English",
+  "studentProfile": "Student Profile",
+  "name": "Name",
+  "nim": "Student ID",
+  "studyProgram": "Study Program",
+  "campus": "Campus",
+  "semester": "Semester",
+  "coordinates": "Latitude: {lat}, Longitude: {lng}",
+  "@coordinates": {
+    "placeholders": {
+      "lat": {
+        "type": "String"
+      },
+      "lng": {
+        "type": "String"
+      }
+    }
+  },
+  "markAsRead": "Mark as Read",
+  "markAsNotRead": "Mark as Not Read",
+  "addAnotherBook": "Add Another Book",
+  "welcomeTagline": "Track your personal book collection and reading progress.",
+  "splashCaption": "Mobile Programming Practicum Exam",
+  "studentName": "Student Name",
+  "knownAs": "Known As",
+  "identity": "Identity"
+}
